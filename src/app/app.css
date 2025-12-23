@@ -1,0 +1,19 @@
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  background-color: #e49c59;
+  padding: 15px 0;
+}
+
+.nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.nav a:hover {
+  color: #a169f0;
+}

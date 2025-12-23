@@ -1,0 +1,28 @@
+<section class="course-detail">
+  <h1 class="course-title">
+    Course: {{ courseId }}
+  </h1>
+
+  <nav class="course-nav">
+    <a
+      class="course-tab"
+      routerLink="overview"
+    >
+      Overview
+    </a>
+
+    <a
+      class="course-tab"
+      routerLink="lessons"
+    >
+      Lessons
+    </a>
+  </nav>
+
+  <!-- CHILD ROUTES LOAD HERE -->
+  <router-outlet></router-outlet>
+
+  <a class="back-link" routerLink="/courses">
+    ← Back to Courses
+  </a>
+</section>
